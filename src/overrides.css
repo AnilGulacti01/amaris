@@ -1,0 +1,8 @@
+.aqua{cursor:grab;touch-action:none;transition:transform .25s ease}.aqua:active,.aqua.is-dragging{cursor:grabbing}.aqua.is-dragging img{filter:drop-shadow(0 0 22px rgba(255,255,255,.35));transform:scale(1.04)}
+.menu-aqua img,.aqua img{pointer-events:none;user-select:none;-webkit-user-drag:none}
+.menu-aqua.is-dragging img,.aqua.is-dragging img{filter:none!important;transform:none!important}
+.menu-aqua.is-dragging{transition:none!important;will-change:transform;backface-visibility:hidden;transform-style:preserve-3d}
+.menu-aqua{transform-origin:50% 7%}
+.menu-aqua{animation:none!important}
+.menu-aqua{position:absolute;z-index:3;right:6vw;top:48%;width:clamp(110px,16vw,190px);text-align:center;cursor:grab;touch-action:none;transition:transform .25s ease;animation:rise .9s .55s both}.menu-aqua img{width:100%;display:block;filter:drop-shadow(0 18px 18px rgba(0,0,0,.65))}.menu-aqua span{font:9px 'DM Mono';color:#777;text-transform:uppercase}.menu-aqua.is-dragging{cursor:grabbing}.menu-aqua.is-dragging img{filter:drop-shadow(0 0 22px rgba(255,255,255,.35));transform:scale(1.04)}
+@media(max-width:600px){.menu-aqua{right:5vw;top:auto;bottom:12vh;width:92px}.menu-aqua span{font-size:8px}}

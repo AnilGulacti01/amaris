@@ -1,0 +1,20 @@
+# Bağımlılıklar
+node_modules/
+
+# Derleme çıktıları
+dist/
+android/
+.generated-backup/
+
+# Paketler ve loglar
+*.apk
+*.aab
+*.log
+
+# Ortam / editör
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
